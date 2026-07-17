@@ -1,0 +1,7 @@
+build/
+ManagedLoader/obj/
+*.user
+*.sdf
+*.suo
+.DS_Store
+Thumbs.db
